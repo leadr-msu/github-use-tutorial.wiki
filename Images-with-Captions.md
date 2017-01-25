@@ -2,7 +2,7 @@ Because LEADR projects often require captions on images in order to allow for pr
 
 To add captions to images, it is important to use the <figure> container. Figure containers allow a <figcaption> container within, which makes captioning painless. Furthermore, any changes to the image's size, alignment, or other attributes should be made to the <figure> tag instead. Define the `<img>` tag with `width="100%"` in order to ensure the image's width expands and contracts as you change the size of the <figure> container.
 
-Finally, to create a popover that displays the citation information about your image, use an <a> tag with the `href` attribute set to `"#"`, the `rel` attribute set to `"citation"`, the `data-toggle` attribute set to `"popover"`, and the `data-content` defined as the text of your citation.
+Finally, some html pages allow a popover link. To create a popover that displays the citation information about your image, use an <a> tag with the `href` attribute set to `"#"`, the `rel` attribute set to `"citation"`, the `data-toggle` attribute set to `"popover"`, and the `data-content` defined as the text of your citation.
 
 Here is some example code for an image with a caption, *without* a popover:
 
