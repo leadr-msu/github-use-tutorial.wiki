@@ -1,6 +1,6 @@
 To commit local changes to your cloned repo, save the files in the text editor and then go to the GitHub application.
 
-![](img/changes-tab.png)
+[![give a title and commit local changes](img/changes-tab.png)](img/changes-tab.png)
 
 Make sure you have selected the correct repo on the left side of the window (you can see in this image that I have several repos).
 
