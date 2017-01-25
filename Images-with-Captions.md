@@ -6,10 +6,12 @@ Finally, some html pages allow a popover link. To create a popover that displays
 
 Here is some example code for an image with a caption, *without* a popover:
 
-````<figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
+````html
+<figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
 <img src="images/gebel2.jpeg" width="100%" />
 <figcaption>Image 1 - "Gebel el Haridi, Quarry F Entrance"</figcaption>
-</figure>````
+</figure>
+````
 
 And here is a similar example, *with* a popover:
 
