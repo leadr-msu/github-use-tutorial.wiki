@@ -4,16 +4,27 @@ To add captions to images, it is important to use the <figure> container. Figure
 
 Finally, to create a popover that displays the citation information about your image, use an <a> tag with the `href` attribute set to `"#"`, the `rel` attribute set to `"citation"`, the `data-toggle` attribute set to `"popover"`, and the `data-content` defined as the text of your citation.
 
-Here is some example code for an image with a caption:
+Here is some example code for an image with a caption, *without* a popover:
 
-    <figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">
+    <figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
     
-    <img src="images/duck.jpg" width="100%" />
+    <img src="images/gebel2.jpeg" width="100%" />
     
-    <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.
-    2009. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A 
-    duck</figcaption>
+    <figcaption>Image 1 - "Gebel el Haridi, Quarry F Entrance"</figcaption>
     
     </figure>
+
+And here is a similar example, *with* a popover:
+
+    <figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
+    
+    <img src="images/gebel2.jpeg" width="100%" />
+    
+    <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="The Egypt 
+    Exploration Society. Gebel el Haridi, Quarry F entrance. Flickr, accessed 24 October 
+    2016.">Image 1</a> - "Gebel el Haridi, Quarry F Entrance"</figcaption>
+    
+    </figure>
+
 
 To see this code in action, go to this [example code page](https://leadr-msu.github.io/github-use-tutorial/figure-code.html).

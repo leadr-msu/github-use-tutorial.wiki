@@ -1,6 +1,6 @@
 # Introduction to this Wiki Guide
 
-This guide covers most of the basic tasks one will need to do to successfully complete their GitHub project in their MSU Anthropology course.
+This guide covers most of the basic tasks one will need to do to succeed in a class using GitHub. This tutorial uses the Spring 2016 iteration of [_This is Indian Country_](https://github.com/msu-anthropology/indian-country-ss16) to demonstrate various examples, but they should be general enough for any course.
 
 1. [[Forking a Repository|Forking a Repository]]
 1. [[Cloning a Repository|Cloning a Repository]]
