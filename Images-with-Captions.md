@@ -8,25 +8,20 @@ Here is some example code for an image with a caption, *without* a popover:
 
 ````html
 <figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
-
-<img src="images/gebel2.jpeg" width="100%" />
-
-<figcaption>Image 1 - "Gebel el Haridi, Quarry F Entrance"</figcaption>
-
+  <img src="images/gebel2.jpeg" width="100%" />
+  <figcaption>Image 1 - "Gebel el Haridi, Quarry F Entrance"</figcaption>
 </figure>
 ````
 
 And here is a similar example, *with* a popover:
 
-    <figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
-    
-    <img src="images/gebel2.jpeg" width="100%" />
-    
-    <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="The Egypt 
-    Exploration Society. Gebel el Haridi, Quarry F entrance. Flickr, accessed 24 October 
-    2016.">Image 1</a> - "Gebel el Haridi, Quarry F Entrance"</figcaption>
-    
-    </figure>
-
+````html
+<figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
+  <img src="images/gebel2.jpeg" width="100%" />
+  <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="The Egypt 
+  Exploration Society. Gebel el Haridi, Quarry F entrance. Flickr, accessed 24 October 
+  2016.">Image 1</a> - "Gebel el Haridi, Quarry F Entrance"</figcaption> 
+</figure>
+````
 
 To see this code in action, go to this [example code page](https://leadr-msu.github.io/github-use-tutorial/figure-code.html).
