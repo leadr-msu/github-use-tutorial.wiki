@@ -1,6 +1,6 @@
 # Introduction to this Wiki Guide
 
-Prepared by Brian Geyer
+Prepared by Brian Samuel Geyer
 
 This guide covers most of the basic tasks one will need to do to succeed in a class using GitHub. This tutorial uses the Spring 2016 iteration of [_This is Indian Country_](https://github.com/msu-anthropology/indian-country-ss16) to demonstrate various examples, but they should be general enough for any course.
 
